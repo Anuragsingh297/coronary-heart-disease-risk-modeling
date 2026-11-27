@@ -1,0 +1,17 @@
+{
+  "best_params": {
+    "clf__C": 0.01,
+    "clf__penalty": "l2",
+    "clf__solver": "liblinear",
+    "pca__n_components": 14
+  },
+  "cv_best_roc_auc": 0.7638,
+  "test_accuracy": 0.8172,
+  "test_precision_macro": 0.7103,
+  "test_recall_macro": 0.5666,
+  "test_precision_weighted": 0.7837,
+  "test_recall_weighted": 0.8172,
+  "test_f1_weighted": 0.772,
+  "test_roc_auc": 0.7578,
+  "pca_components_selected": 14
+}
